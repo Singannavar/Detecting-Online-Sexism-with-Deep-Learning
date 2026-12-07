@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.8395,
+  "precision_macro": 0.7848003970537208,
+  "recall_macro": 0.7647443094824946,
+  "f1_macro": 0.7737776593810388,
+  "precision_sexist": 0.6876430205949656,
+  "recall_sexist": 0.6195876288659794,
+  "f1_sexist": 0.6518438177874186,
+  "confusion_matrix": [
+    [
+      2757,
+      273
+    ],
+    [
+      369,
+      601
+    ]
+  ],
+  "model": "BiLSTM",
+  "dev_f1_macro": 0.7629108813519381,
+  "train_time_sec": 749.2600004673004,
+  "n_params": 2863410,
+  "epochs_run": 7
+}

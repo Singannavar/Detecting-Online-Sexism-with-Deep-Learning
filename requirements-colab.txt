@@ -1,0 +1,9 @@
+# Google Colab only. Colab already provides torch (with CUDA), numpy, pandas, scipy,
+# scikit-learn and matplotlib, so those are NOT reinstalled here (reinstalling them breaks
+# Colab's own packages). Only the Hugging Face stack the project needs is pinned.
+# Note: pip may warn that Colab's unused `datasets` package wants an older huggingface-hub.
+# This project does not use `datasets`, so that warning is harmless.
+transformers==5.26.0
+tokenizers==0.23.3
+huggingface_hub==2.6.0
+safetensors==0.8.0

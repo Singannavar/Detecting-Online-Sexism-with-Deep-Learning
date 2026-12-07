@@ -1,0 +1,27 @@
+{
+  "rows": 20000,
+  "splits": {
+    "train": {
+      "not sexist": 10602,
+      "sexist": 3398
+    },
+    "dev": {
+      "not sexist": 1514,
+      "sexist": 486
+    },
+    "test": {
+      "not sexist": 3030,
+      "sexist": 970
+    }
+  },
+  "sexist_share": 0.2427,
+  "categories": {
+    "2. derogation": 2271,
+    "3. animosity": 1665,
+    "4. prejudiced discussions": 475,
+    "1. threats, plans to harm and incitement": 443
+  },
+  "words_mean": 23.3096,
+  "words_median": 22.0,
+  "words_max": 58
+}

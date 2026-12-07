@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.8305,
+  "precision_macro": 0.7688464101858459,
+  "recall_macro": 0.7805314552073764,
+  "f1_macro": 0.7743006315587637,
+  "precision_sexist": 0.6411992263056093,
+  "recall_sexist": 0.6835051546391753,
+  "f1_sexist": 0.6616766467065869,
+  "confusion_matrix": [
+    [
+      2659,
+      371
+    ],
+    [
+      307,
+      663
+    ]
+  ],
+  "model": "TF-IDF + LogReg",
+  "dev_f1_macro": 0.7674665204637986,
+  "train_time_sec": 6.730527639389038,
+  "best_C": 2.0,
+  "n_features": 95372
+}
